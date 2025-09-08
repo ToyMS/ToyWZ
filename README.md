@@ -1,0 +1,2 @@
+# ToyWZ
+.wz files
